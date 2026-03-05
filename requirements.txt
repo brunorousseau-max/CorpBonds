@@ -54,7 +54,7 @@ pillow==11.3.0
 platformdirs==4.4.0
 plotly==6.3.0
 prometheus_client==0.22.1
-protobuf==6.31.1
+protobuf==6.33.5
 pyarrow==21.0.0
 pycparser==2.22
 pydeck==0.9.1
