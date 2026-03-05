@@ -23,7 +23,7 @@ entrypoints==0.4
 extra-streamlit-components==0.1.81
 Faker==37.6.0
 favicon==0.7.0
-filelock==3.19.1
+filelock==3.20.3
 fonttools==4.59.2
 fredapi==0.5.2
 frozendict==2.4.6
