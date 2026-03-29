@@ -60,7 +60,7 @@ pycparser==2.22
 pydeck==0.9.1
 PyJWT==2.10.1
 pymdown-extensions==10.16.1
-pyOpenSSL==25.1.0
+pyOpenSSL==26.0.0
 pyparsing==3.2.3
 python-dateutil==2.9.0.post0
 python-dotenv==1.1.1
