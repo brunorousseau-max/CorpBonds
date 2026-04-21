@@ -38,7 +38,7 @@ jmespath==1.0.1
 jsonschema==4.25.1
 jsonschema-specifications==2025.4.1
 kiwisolver==1.4.7
-lxml==6.0.1
+lxml==6.1.0
 Markdown==3.9
 markdownlit==0.0.7
 MarkupSafe==3.0.2
